@@ -33,7 +33,7 @@ const localeSwitchHref = await termLocaleSwitchHref("tag", tag, locale, "article
 Astro.response.headers.set("Cache-Control", "public, s-maxage=300, stale-while-revalidate=3600");
 ---
 
-<MainLayout title={m.articles_tag} localeSwitchHref={localeSwitchHref}>
+<MainLayout title={`${m.articles_tag} ${displayTag}`} localeSwitchHref={localeSwitchHref}>
   <main class="space-y-20 flex-grow">
     <div class="py-8 px-4 mx-auto max-w-screen-xl lg:py-16 lg:px-3">
       <a
@@ -58,7 +58,7 @@ Astro.response.headers.set("Cache-Control", "public, s-maxage=300, stale-while-r
         <span class="ml-1 font-bold text-lg">All Articles</span>
       </a>
 
-      <h2 class="text-2xl pb-3">#{capitalize(displayTag)}</h2>
+      <h1 class="text-2xl pb-3">#{capitalize(displayTag)}</h1>
       <div class="grid gap-8 lg:grid-cols-2">
         {tagArticles.map((article) => <ArticleCard article={article} />)}
       </div>

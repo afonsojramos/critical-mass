@@ -63,5 +63,11 @@
   "location_friday": "Friday",
   "location_saturday": "Saturday",
   "location_last_friday_of_month": "Last Friday of the month",
-  "location_of_every_month": "of the month"
+  "location_of_every_month": "of the month",
+  "home_meta_title": "Monthly bike rides in Portugal",
+  "blog_meta_title": "Articles on cycling and Critical Mass",
+  "blog_meta_description": "Articles on the history of Critical Mass, how to ride safely in a group, and how cycling is changing cities in Portugal and around the world.",
+  "events_meta_description": "Critical Mass and Kidical Mass events in Portugal: special editions, family bike rides, and other cycling initiatives hosted by us or the community.",
+  "gallery_meta_description": "Photos and posters from Critical Mass rides across Portugal. Browse the gallery by city, month, and year.",
+  "gallery_category_meta_description": "from Critical Mass rides across Portugal, organised by city, month, and year. See how each community announces and remembers its rides."
 }

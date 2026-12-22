@@ -1,4 +1,5 @@
 ---
+import HeroImage from "@/assets/hero.png";
 import jsonLDGenerator from "@/utils/jsonLD";
 
 type Props = {
@@ -15,10 +16,13 @@ type Props = {
   frontmatter?: any;
 };
 
+const SITE_ORIGIN = "https://massacritica.pt";
+
 const siteData = {
+  name: "Massa Crítica Portugal",
   image: {
-    src: "/images/critical-mass-logo.png",
-    alt: "Critical Mass Logo",
+    src: HeroImage.src,
+    alt: "Massa Crítica Portugal",
   },
 };
 
@@ -34,6 +38,9 @@ if (canonicalUrl.pathname.length > 1) {
   canonicalUrl.pathname = canonicalUrl.pathname.replace(/\/+$/, "");
 }
 
+// Social networks only load absolute image URLs.
+const imageUrl = new URL(image?.src || siteData.image.src, SITE_ORIGIN).href;
+
 // Again, frontmatter triggers CMS post type
 const jsonLD = jsonLDGenerator({
   type: frontmatter ? "post" : "website",
@@ -46,26 +53,30 @@ const jsonLD = jsonLDGenerator({
 <link rel="canonical" href={canonicalUrl} />
 
 <!-- Open Graph -->
-<meta property="og:site_name" content="Site Name" />
+<meta property="og:site_name" content={siteData.name} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonicalUrl} />
-<meta property="og:image" content={image?.src || siteData.image.src} />
-<meta property="og:image:url" content={image?.src || siteData.image.src} />
+<meta property="og:image" content={imageUrl} />
+<meta property="og:image:url" content={imageUrl} />
 <meta
   property="og:image:secure_url"
-  content={image?.src || siteData.image.src}
+  content={imageUrl}
 />
-<meta property="og:image:type" content="image/jpeg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="600" />
+{!image && (
+  <>
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content={String(HeroImage.width)} />
+    <meta property="og:image:height" content={String(HeroImage.height)} />
+  </>
+)}
 <meta property="og:image:alt" content={image?.alt || siteData.image.alt} />
 
 <!-- Twitter -->
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content={image?.src || siteData.image.src} />
+<meta name="twitter:image" content={imageUrl} />
 <meta name="twitter:image:alt" content={title} />
 
 <!-- Using environment domain -->

@@ -65,6 +65,12 @@ export interface SiteCopy {
   location_saturday: string;
   location_last_friday_of_month: string;
   location_of_every_month: string;
+  home_meta_title: string;
+  blog_meta_title: string;
+  blog_meta_description: string;
+  events_meta_description: string;
+  gallery_meta_description: string;
+  gallery_category_meta_description: string;
 }
 
 type MessageFunction = (

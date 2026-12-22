@@ -13,7 +13,7 @@ const m = await getSiteCopy(Astro.currentLocale);
 Astro.response.headers.set("Cache-Control", "public, s-maxage=300, stale-while-revalidate=3600");
 ---
 
-<MainLayout description={m.description}>
+<MainLayout title={m.home_meta_title} description={m.description}>
   <Hero />
   <Locations />
   <LatestEvents />
