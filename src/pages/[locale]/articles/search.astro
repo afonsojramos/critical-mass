@@ -55,7 +55,7 @@ Astro.response.headers.set("Cache-Control", "public, s-maxage=60, stale-while-re
       <br />
       <SearchForm />
       <br />
-      <h2 class="text-2xl pb-3 mt-6">Results For <strong>{query}</strong></h2>
+      <h1 class="text-2xl pb-3 mt-6">Results For <strong>{query}</strong></h1>
       <div class="grid gap-8 lg:grid-cols-2">
         {searchResults.map((article) => <ArticleCard article={article} />)}
       </div>

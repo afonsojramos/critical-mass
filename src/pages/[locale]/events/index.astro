@@ -17,7 +17,7 @@ const { entries: allEvents } = await getEmDashCollection("events", {
 Astro.response.headers.set("Cache-Control", "public, s-maxage=300, stale-while-revalidate=3600");
 ---
 
-<MainLayout title={m.events_title} description={m.events_description}>
+<MainLayout title={m.events_title} description={m.events_meta_description}>
   <main class="space-y-20">
     <div class="py-8 px-4 mx-auto max-w-screen-xl lg:py-16 lg:px-3">
       <div class="text-center mb-12">

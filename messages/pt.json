@@ -63,5 +63,11 @@
   "location_friday": "Sexta-feira",
   "location_saturday": "Sábado",
   "location_last_friday_of_month": "Última sexta-feira do mês",
-  "location_of_every_month": "do mês"
+  "location_of_every_month": "do mês",
+  "home_meta_title": "Passeios mensais de bicicleta",
+  "blog_meta_title": "Artigos sobre bicicletas e a Massa Crítica",
+  "blog_meta_description": "Artigos sobre a história da Massa Crítica, como pedalar em grupo com segurança e como a bicicleta está a transformar as cidades em Portugal e no mundo.",
+  "events_meta_description": "Eventos da Massa Crítica e da Kidical Mass em Portugal: edições especiais, passeios em família e outras iniciativas nossas ou da comunidade.",
+  "gallery_meta_description": "Fotografias e cartazes dos passeios da Massa Crítica em Portugal. Explora a galeria por cidade, mês e ano.",
+  "gallery_category_meta_description": "dos passeios da Massa Crítica em Portugal, por cidade, mês e ano. Vê como cada comunidade anuncia e recorda os seus passeios."
 }

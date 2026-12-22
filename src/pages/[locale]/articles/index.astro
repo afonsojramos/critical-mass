@@ -22,13 +22,13 @@ const allBlogArticles = await withEntryReferences("blog", blogEntries, { author:
 Astro.response.headers.set("Cache-Control", "public, s-maxage=300, stale-while-revalidate=3600");
 ---
 
-<MainLayout title={m.blog_title} description={m.blog_description}>
+<MainLayout title={m.blog_meta_title} description={m.blog_meta_description}>
   <main class="space-y-20">
     <div class="py-8 px-4 mx-auto max-w-screen-xl lg:py-16 lg:px-3">
       <div class="mx-auto max-w-screen-sm text-center mb-8">
-        <h2 class="mb-4 text-3xl lg:text-4xl tracking-tight font-extrabold">
+        <h1 class="mb-4 text-3xl lg:text-4xl tracking-tight font-extrabold">
           {m.blog_title}
-        </h2>
+        </h1>
         <p class="font-light sm:text-xl">
           {m.blog_description}
         </p>
